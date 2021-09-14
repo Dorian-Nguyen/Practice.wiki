@@ -3,7 +3,7 @@ Since you can't create folders, I will use this to outline the courses and corre
 Java Programming: Solving Problems with Software
 * Week1:
 * Week2:
-* Week3:
+* Week3: Cold.Java, weather.java, WhichCountriesExport.java
 * Week4: BabyBirths.java
 
 Java Programming: Arrays, Lists, and Structured Data
