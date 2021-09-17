@@ -7,7 +7,7 @@ Java Programming: Solving Problems with Software
 * Week4: BabyBirths.java
 
 Java Programming: Arrays, Lists, and Structured Data
-* Week1: WordPlay.java
+* Week1: WordPlay.java DiceRolling.java WordLengths.java
 * Week2:
 * Week3:
 * Week4:
